@@ -1,0 +1,7 @@
+{
+  "name": "TalentBrain OS",
+  "description": "Next-Generation HR Automation System powered by Gemini. Features intelligent resume ranking, AI-driven interviews, and predictive hiring analytics.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
